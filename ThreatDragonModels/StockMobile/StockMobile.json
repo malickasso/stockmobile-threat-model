@@ -4,15 +4,26 @@
   "released_at": "",
   "summary": {
     "title": "StockMobile",
-    "owner": "",
-    "description": "",
+    "owner": "Abdou Malick",
+    "description": "Application de gestion de stock et de ventes pour petits commerçants : app mobile Flutter, API FastAPI (JWT), PostgreSQL, service de paiement mobile externe, tableau de bord web d'administration",
     "id": 0
   },
   "detail": {
     "contributors": [],
-    "diagrams": [],
-    "diagramTop": 0,
-    "reviewer": "",
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "StockMobile - Niveau 1",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [],
+        "description": "DFD niveau 1"
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Orace KAKPO",
     "threatTop": 0
   }
 }
